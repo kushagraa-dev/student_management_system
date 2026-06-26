@@ -24,5 +24,3 @@ A command-line application to manage student records, built with **Python** and 
 - **Interface:** Command Line (Terminal)
 
 ---
-
-## 📁 Project Structure
